@@ -55,7 +55,8 @@ The DUT has:
 
 Example:
 
-![DUT Block Diagram](docs/dut_block_diagram.png)
+![DUT Block Diagram](<img width="423" height="189" alt="image" src="https://github.com/user-attachments/assets/a801cea6-9e47-4b91-9f25-edab3cbeba6e" />
+)
 
 ---
 
